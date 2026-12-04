@@ -26,6 +26,18 @@
 //! - [`eigen`] - Jacobi eigendecomposition and design conditioning
 //! - [`halton`] - Halton low-discrepancy site generator
 //! - [`corr_helper`] - Polynomial basis plus re-exported geometry/site helpers
+//!
+//! # Example
+//!
+//! ```
+//! use corr_solver_rs::corr_helper::create_2d_sites;
+//! use corr_solver_rs::geometry::construct_distance_matrix;
+//!
+//! let site = create_2d_sites(2, 2);
+//! let distances = construct_distance_matrix(&site);
+//! assert_eq!(distances.rows(), 4);
+//! assert_eq!(distances.cols(), 4);
+//! ```
 
 #![allow(non_snake_case)]
 
